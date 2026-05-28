@@ -1,0 +1,52 @@
+{
+  "name": "enkripsi-file",
+  "version": "1.2.0",
+  "description": "CLI enkripsi & dekripsi file massal — AES-256-CBC/GCM + Obfuscation multi-bahasa (JS, Python, PHP, C/C++, Java)",
+  "main": "index.js",
+  "bin": {
+    "enkripsi-file": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "prepublishOnly": "node --check index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "commander": "^11.1.0",
+    "enkripsi-file": "^1.2.0",
+    "inquirer": "^8.2.6",
+    "javascript-obfuscator": "^4.1.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "encryption",
+    "dekripsi",
+    "enkripsi",
+    "aes-256",
+    "gcm",
+    "cbc",
+    "scrypt",
+    "pbkdf2",
+    "cli",
+    "security",
+    "filecrypt",
+    "bulk-encryption",
+    "obfuscation",
+    "javascript-obfuscator",
+    "python-obfuscator",
+    "php-obfuscator",
+    "java-obfuscator",
+    "c-obfuscator",
+    "code-protection",
+    "indonesia"
+  ],
+  "author": "ALDY",
+  "license": "MIT",
+  "preferGlobal": true
+}
